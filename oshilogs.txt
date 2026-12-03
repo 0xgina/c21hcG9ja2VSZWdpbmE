@@ -12,72 +12,61 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Regina =====
-[1]Regina      |17:55:15 | 02-12-2026| login OK @reginazaliva | score=3870 rank=1874
-[1]Regina      |17:55:15 | 02-12-2026| serverTime=2026-12-02T17:55:15.000Z local=2026-12-02T17:55:15.223Z
+[1]Regina      |03:22:19 | 03-12-2026| login OK @reginazaliva | score=3970 rank=1568
+[1]Regina      |03:22:19 | 03-12-2026| serverTime=2026-12-03T03:22:19.000Z local=2026-12-03T03:22:19.629Z
 --> [1]Regina menjalankan: Claim Daily
-[1]Regina      |17:55:16 | 02-12-2026| daily: OK +10 poin score=3880
---> [1]Regina menjalankan: Auto All Tasks (9 pending)
-[1]Regina      |17:55:17 | 02-12-2026| [1/9] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185725823825320
-[1]Regina      |17:55:17 | 02-12-2026| delay 10s...
-[1]Regina      |17:55:29 | 02-12-2026| [2/9] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185785753128890
-[1]Regina      |17:55:29 | 02-12-2026| delay 10s...
-[1]Regina      |17:55:41 | 02-12-2026| [3/9] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185799598822576
-[1]Regina      |17:55:41 | 02-12-2026| delay 10s...
-[1]Regina      |17:55:52 | 02-12-2026| [4/9] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185774644796225
-[1]Regina      |17:55:52 | 02-12-2026| delay 10s...
-[1]Regina      |17:56:04 | 02-12-2026| [5/9] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185839390990325
-[1]Regina      |17:56:04 | 02-12-2026| delay 10s...
-[1]Regina      |17:56:15 | 02-12-2026| [6/9] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185955048487252
-[1]Regina      |17:56:15 | 02-12-2026| delay 10s...
-[1]Regina      |17:56:27 | 02-12-2026| [7/9] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128186288635619072
-[1]Regina      |17:56:27 | 02-12-2026| delay 10s...
-[1]Regina      |17:56:38 | 02-12-2026| [8/9] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128185967328674074
-[1]Regina      |17:56:38 | 02-12-2026| delay 10s...
-[1]Regina      |17:56:50 | 02-12-2026| [9/9] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/reginazaliva/status/2128186325530325659
-[1]Regina      |17:56:50 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Regina      |17:56:51 | 02-12-2026| [1/1] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128181819036287 | proof=https://x.com/reginazaliva/status/2128186215078894553
+[1]Regina      |03:22:21 | 03-12-2026| daily: sudah klaim (already=true) score=3970
+--> [1]Regina menjalankan: Auto All Tasks (3 pending)
+[1]Regina      |03:22:22 | 03-12-2026| [1/3] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/reginazaliva/status/2128328399888267049
+[1]Regina      |03:22:22 | 03-12-2026| delay 10s...
+[1]Regina      |03:22:34 | 03-12-2026| [2/3] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/reginazaliva/status/2128328527096655542
+[1]Regina      |03:22:34 | 03-12-2026| delay 10s...
+[1]Regina      |03:22:46 | 03-12-2026| [3/3] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/reginazaliva/status/2128328597159030221
+[1]Regina      |03:22:46 | 03-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Regina      |03:22:47 | 03-12-2026| [1/1] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128316513841230 | proof=https://x.com/reginazaliva/status/2128328504532244795
 --> [1]Regina menjalankan: Watch Anime
-[1]Regina      |17:56:51 | 02-12-2026| watch: semua video sudah completed
+[1]Regina      |03:22:47 | 03-12-2026| watch: semua video sudah completed
 --> [1]Regina menjalankan: Read Article
-[1]Regina      |17:56:52 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Regina      |17:56:52 | 02-12-2026| mint eligibility: {"userId":"1719616659365974016","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zregina","status":"submitted","revision":"76745fab-1727-4c28-9a8a-03b37ef743dc",
-[1]Regina      |17:56:52 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Regina      |03:22:48 | 03-12-2026| news: 35/37 artikel selesai dibaca
+[1]Regina      |03:22:48 | 03-12-2026| mint eligibility: {"userId":"1719616659365974016","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zregina","status":"submitted","revision":"76745fab-1727-4c28-9a8a-03b37ef743dc",
+[1]Regina      |03:22:55 | 03-12-2026| news [1/2] oshi-cashtag-on-x-2026-12: OK completed=36
+[1]Regina      |03:23:03 | 03-12-2026| news [2/2] oshi-cashback-swap-2026-12: OK completed=37
 --> [1]Regina menjalankan: Quiz Anime
 --> [1]Regina menjalankan: Music Missions (realtime, bisa lama!)
-[1]Regina      |17:56:53 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Regina      |17:56:54 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Regina      |17:56:54 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Regina      |17:56:54 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Regina      |03:23:06 | 03-12-2026| music: kedua misi sudah tercapai, stop
+[1]Regina      |03:23:06 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Regina      |03:23:06 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Regina      |03:23:06 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Regina menjalankan: Claim Missions
-[1]Regina      |17:56:54 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Regina      |17:56:54 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Regina      |17:56:54 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Regina      |03:23:06 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Regina      |03:23:06 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Regina      |03:23:06 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Regina menjalankan: Check Eligibility
 
 --- eligibility [1]Regina ---
-  @reginazaliva | score=3870 rank=1874
-  tasks    [###########---------] 11/20
+  @reginazaliva | score=3970 rank=1568
+  tasks    [#################---] 18/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 35/35
+  artikel  [####################] 37/37
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Regina menjalankan: Read Manga
-[1]Regina      |17:56:56 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Regina      |03:23:09 | 03-12-2026| manga: 0/13 chapter belum completed
 --> [1]Regina menjalankan: Get Gift
-[1]Regina      |17:56:58 | 02-12-2026| gift: 3/12 belum diterima
-[1]Regina      |17:56:59 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Regina      |17:57:01 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Regina      |17:57:04 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regina      |03:23:11 | 03-12-2026| gift: 3/12 belum diterima
+[1]Regina      |03:23:12 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regina      |03:23:14 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regina      |03:23:17 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Regina menjalankan: Setup Profile
-[1]Regina      |17:57:06 | 02-12-2026| profile: bio="https://x.com/reginazaliva" fav=mony rewardAt=1791687958
-[1]Regina      |17:57:06 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Regina      |03:23:19 | 03-12-2026| profile: bio="https://x.com/reginazaliva" fav=mony rewardAt=1791687958
+[1]Regina      |03:23:19 | 03-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Regina menjalankan: Bind Wallet
-[1]Regina      |17:57:07 | 02-12-2026| wallet: sudah terikat DKzaJDSCGE... (solana)
+[1]Regina      |03:23:20 | 03-12-2026| wallet: sudah terikat DKzaJDSCGE... (solana)
 
 == RINGKASAN ==
-- Regina: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Regina: daily=already | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 2 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
